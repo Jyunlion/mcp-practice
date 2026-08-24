@@ -1,6 +1,3 @@
-import { PayService } from "./pay-service.js";
-import { LinePay } from "./line-pay.js";
+import { bootstrap } from "./bootstrap.js";
 
-const paymentProvider = new LinePay();
-const payService = new PayService(paymentProvider);
-payService.processPayment(100);
+bootstrap();
