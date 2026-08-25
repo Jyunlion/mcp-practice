@@ -1,8 +1,14 @@
+import { Server } from './server.js';
+
 export class App {
+
+    constructor(
+        private server: Server,
+    ) {}
 
     start(): void {
 
-        console.log("Application started");
+        this.server.start();
 
     }
 

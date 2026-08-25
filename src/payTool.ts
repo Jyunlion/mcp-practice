@@ -9,3 +9,5 @@ class PayTool {
         this.payService.processPayment(amount);
     }
 }
+
+export { PayTool };
