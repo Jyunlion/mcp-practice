@@ -1,0 +1,13 @@
+{
+  "name": "jyun/mcp-learning-php-server",
+  "description": "A learning MCP server implemented with the official PHP SDK",
+  "type": "project",
+  "require": {
+    "php": "^8.1",
+    "mcp/sdk": "^0.4",
+    "symfony/finder": "^7.4 || ^8.0"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

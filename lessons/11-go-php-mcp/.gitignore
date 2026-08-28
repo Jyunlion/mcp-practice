@@ -1,0 +1,4 @@
+go-server/mcp-go-server
+php-server/vendor/
+__pycache__/
+*.pyc
